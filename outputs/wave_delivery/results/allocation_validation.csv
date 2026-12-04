@@ -1,0 +1,8 @@
+policy,validation_ratio
+PPO zone ensemble,1.0
+PPO zone no forecast,1.0
+DDQN zone ensemble,1.0578117415531705
+DQN zone no forecast,1.0719645152847732
+DDQN zone no forecast,1.080436539956473
+DQN zone ensemble,1.1104003711913335
+DDQN row ensemble,1.2405711849023402

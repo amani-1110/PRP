@@ -1,0 +1,12 @@
+# Versions recorded in the final executed notebook (Python 3.11.18, CPU).
+numpy==2.4.6
+pandas==3.1.2
+matplotlib==3.11.2
+networkx==3.6.1
+torch==2.15.0
+scikit-learn==1.9.1
+nbformat==5.11.1
+# Notebook interface and kernel; exact versions not recorded in manifest.
+ipython
+ipykernel
+jupyter
