@@ -8,15 +8,6 @@ __pycache__/
 venv/
 .env
 
-# Reproducible intermediate data
-/data/processed/*
-!/data/processed/.gitkeep
-
-# Large CAD and archive files
-*.dwg
-*.dxf
-*.zip
-
 # Temporary and system files
 *.tmp
 .DS_Store
